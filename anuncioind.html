@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tapia Inmobiliaria&reg; | Casas y Departamentos</title>
+    <meta name="description" content="El hogar de tus sueños está aqui, al alcance de un click">
+    <meta name="keywords" content="inmobiliaria, bienes raices, casa, departamento"> 
+    <meta name = "author" content = "Antonio Tapia">
+    <link  rel="icon" href="build/imagenes/favicon.png" type="png"> <!-- miniatura en la pestaña -->
+    <!-- ETIQUETAS PARA REDES SOCIALES -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tapia Inmobiliaria&reg; | Casas y Departamentos">
+    <meta property="og:description" content="El hogar de tus sueños está aqui, al alcance de un click">
+    <meta property="og:url" content="https://tapiainmobiliaria.netlify.app">
+    <meta property="og:site_name" content="Tapia Inmobiliaria">
+    <meta property="og:image" content="https://i.postimg.cc/zBWK6sn0/logo.jpg">
+    <meta property="og:image:secure_url" content="https://i.postimg.cc/zBWK6sn0/logo.jpg">
+    <meta property="og:image:width" content="300">
+    <meta property="og:image:height" content="300">
+    <meta property="og:image:alt" content="logo">
+    <meta property="og:image:type" content="image/jpg">
+    <!-- PRELOAD -->
+    <link rel="preload" href="build/css/app.css" as="style">
+    <link rel="stylesheet" href="build/css/app.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor">
+            <div class="barra"> <!-- BLOQUE BARRA -->
+                <a class="logo" href="/"> <!-- BLOQUE LOGO -->
+                    <h1 class="logo__nombre no-margin">Tapia<span class="logo__nombre--negrita">Inmobiliaria</span></h1>
+                </a> <!-- FIN BLOQUE LOGO -->
+
+                <div class="menu-celulares">
+                    <img src="build/imagenes/barras.svg" alt="menu desplegable">
+                </div>
+
+                <nav class="navegacion-ini"> <!-- BLOQUE NAVEGACION -->
+                    <img class="dark-mode-boton" src="build/imagenes/dark-mode.svg" alt="dark mode">
+                    <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                    <a class="navegacion__enlace" href="anuncios.html">Anuncios</a>
+                    <a class="navegacion__enlace" href="blog.html">Blog</a>
+                    <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                </nav> <!-- FIN BLOQUE NAVEGACION -->
+            </div> <!-- FIN BLOQUE BARRA -->
+        </div>
+    </header>
+
+    <main class="contenedor seccion contenido-centrado">
+        <h2>Casa en Venta: Lago Amanali</h2>
+        
+        <picture class="resumen-propiedad-imagen">
+            <source srcset="build/imagenes/anuncio1.webp" type="image/webp" loading="lazy">
+            <img src="build/imagenes/anuncio1.jpg" alt="imagen anuncio" loading="lazy">
+        </picture>
+
+        <div class="resumen-propiedad">
+            <p class="anuncio__precio anuncioind">$ 2,599,000.00</p>
+            <ul class="anuncio__iconos anuncioind">
+                <li>
+                    <img src="build/imagenes/icono_wc.svg" alt="icono wc" loading="lazy">
+                    <p>3</p>
+                </li>
+                <li>
+                    <img src="build/imagenes/icono_dormitorio.svg" alt="icono dormitorio" loading="lazy">
+                    <p>4</p>
+                </li>
+                <li>
+                    <img src="build/imagenes/icono_estacionamiento.svg" alt="icono parking" loading="lazy">
+                    <p>2</p>
+                </li>
+            </ul>
+
+            <p class="centrar">Calle Sauces #4, Amanali Country Club & Nautica, Tepeji del Rio de Ocampo, Hgo.</p>
+            <p class="resumen-propiedad-texto">Mauris ex diam, molestie sed eleifend in, euismod convallis eros. Proin finibus, diam quis tristique vestibulum, turpis metus scelerisque massa, vel semper lectus eros eget tortor. Quisque convallis arcu purus, eu feugiat sem pulvinar vel. Aliquam vehicula tellus metus, non dapibus risus rutrum posuere. Phasellus vitae erat interdum, vulputate felis eu, commodo turpis. Praesent auctor, nibh a pretium maximus, felis dui tempus est, ut tincidunt turpis ligula aliquam sapien. Nullam fringilla ante scelerisque, laoreet orci eu, cursus enim. Morbi eleifend blandit neque, non condimentum lorem egestas congue. Suspendisse efficitur tellus odio, sit amet dictum nulla auctor eget. Donec vitae mollis mi, quis sodales quam. Maecenas sit amet nulla libero. </p>
+            <p class="resumen-propiedad-texto">Morbi ac libero quis ligula consectetur porttitor. Vivamus aliquet ante nec ligula sagittis, id blandit leo iaculis. Sed maximus vulputate odio eu viverra. Donec mauris enim, egestas in eleifend at, luctus ullamcorper tortor. Nam vestibulum condimentum ante. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla facilisi. Fusce dictum sodales magna at tincidunt. Nullam porta faucibus quam in finibus. Etiam vestibulum erat gravida lobortis consequat. Praesent augue ex, eleifend vel diam nec, vehicula interdum urna. Aliquam maximus odio et nibh fringilla, ac tempor libero dapibus. Sed dapibus eget augue vitae facilisis. Morbi faucibus ante blandit eros dapibus, non ultricies nunc consectetur. </p>
+        </div>
+
+        <div class="galeria" id="galeria">
+            <h3>Galería</h3>
+            <p>Toca para expandir.</p>
+
+            <!-- Las imagenes se añaden con codigo JavaScript (ver app.js en src) -->
+            <ul class="galeria__imagenes"></ul> <!-- 2 clases -->
+        </div>
+
+        <div class="boton">
+            <a href="contacto.html" class="boton--verde-inline">¡Me interesa!</a>
+        </div>
+
+        <a href="anuncios.html" class="boton--amarillo-inline boton-volver">&laquo; Volver</a>
+    </main>
+
+    <footer class="footer seccion"> 
+        <div class="contenedor contenido-footer">
+            <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                <a class="navegacion__enlace" href="anuncios.html">Anuncios</a>
+                <a class="navegacion__enlace" href="blog.html">Blog</a>
+                <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+            </nav> <!-- FIN BLOQUE NAVEGACION -->
+        </div>
+
+        <div class="contenido-footer-legal">
+            <a class="navegacion__enlace legal" href="aviso.html">Aviso Legal</a>
+            <a class="navegacion__enlace legal" href="politica.html">Política de Privacidad</a>
+        </div>
+
+        <p class="copyright">Tapia Inmobiliaria &reg; | Todos los derechos reservados 2022 &copy;</p>
+    </footer>
+
+    <!--ENLACE AL CODIGO JS-->
+    <script src="build/js/bundle.js"></script>
+</body>
+</html>

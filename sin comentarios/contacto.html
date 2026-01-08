@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tapia Inmobiliaria&reg; | Casas y Departamentos</title>
+    <meta name="description" content="El hogar de tus sueños está aqui, al alcance de un click">
+    <meta name="keywords" content="inmobiliaria, bienes raices, casa, departamento"> 
+    <meta name = "author" content = "Antonio Tapia">
+    <link  rel="icon" href="build/imagenes/favicon.png" type="png"> 
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tapia Inmobiliaria&reg; | Casas y Departamentos">
+    <meta property="og:description" content="El hogar de tus sueños está aqui, al alcance de un click">
+    <meta property="og:url" content="https://tapiainmobiliaria.netlify.app">
+    <meta property="og:site_name" content="Tapia Inmobiliaria">
+    <meta property="og:image" content="https://i.postimg.cc/zBWK6sn0/logo.jpg">
+    <meta property="og:image:secure_url" content="https://i.postimg.cc/zBWK6sn0/logo.jpg">
+    <meta property="og:image:width" content="300">
+    <meta property="og:image:height" content="300">
+    <meta property="og:image:alt" content="logo">
+    <meta property="og:image:type" content="image/jpg">
+    <link rel="preload" href="build/css/app.css" as="style">
+    <link rel="stylesheet" href="build/css/app.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="contenedor">
+            <div class="barra"> 
+                <a class="logo" href="/"> 
+                    <h1 class="logo__nombre no-margin">Tapia<span class="logo__nombre--negrita">Inmobiliaria</span></h1>
+                </a> 
+
+                <div class="menu-celulares">
+                    <img src="build/imagenes/barras.svg" alt="menu desplegable">
+                </div>
+
+                <nav class="navegacion-ini"> 
+                    <img class="dark-mode-boton" src="build/imagenes/dark-mode.svg" alt="dark mode">
+                    <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                    <a class="navegacion__enlace" href="anuncios.html">Anuncios</a>
+                    <a class="navegacion__enlace" href="blog.html">Blog</a>
+                    <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                </nav> 
+            </div> 
+        </div>
+    </header>
+
+    <main class="contenedor seccion contenido-centrado">
+        <h2>Contacto</h2>
+
+        <picture class="contenido-centrado" style="margin: 0 auto;">
+            <source srcset="build/imagenes/destacada3.webp" type="image/webp" loading="lazy">
+            <img src="build/imagenes/destacada3.jpg" alt="imagen contacto" loading="lazy">
+        </picture>
+
+        <h5 class="banner1">¿Quieres vender tu casa o te interesa alguna de nuestro catálogo?</h5>
+        <h5 class="banner2">Llena el formulario de contacto y un asesor te ayudará a la brevedad</h5>
+
+        <form class="formulario">
+            <fieldset>
+                <legend>Información Personal</legend>
+
+                <div class="campo-especifico">
+                    <label class="campo-especifico__label" for="nombreapellido">Nombre y Apellido: <span class="asterisco">*</span></label>
+                    <input type="text" placeholder="8 caracteres min." id="nombreapellido" required>
+                </div>
+
+                <div class="uno"></div> 
+
+                <div class="campo-especifico">
+                    <label class="campo-especifico__label" for="email">Email: <span class="asterisco">*</span></label>
+                    <input type="email" placeholder="Email" id="email" required>
+                </div>
+
+                <div class="dos"></div> 
+
+                <div class="campo-especifico"> 
+                    <label class="campo-especifico__label" for="mensaje">Mensaje: <span class="asterisco">*</span></label>
+                    <textarea id="mensaje" placeholder="15 caracteres min." required></textarea>
+                </div>
+
+                <div class="cuatro"></div> 
+            </fieldset>
+
+            <fieldset>
+                <legend>Información sobre Propiedad</legend>
+
+                <div class="campo-especifico"> 
+                    <label class="campo-especifico__label" for="opcion">¿Qué desea realizar? <span class="asterisco">*</span></label>
+                    <select id="opcion" required>
+                        <option disabled selected value="">-- Seleccione --</option>
+                        <option value="comprar">Comprar</option>
+                        <option value="vender">Vender</option>
+                    </select>
+                </div>
+
+                <div class="cinco"></div> 
+
+                <div class="campo-especifico"> 
+                    <label class="campo-especifico__label" for="cantidad">Precio | Presupuesto:</label>
+                    <input class="formulario__campo" type="number" id="cantidad" placeholder="(Opcional) MXN $ " min="0">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contacto</legend>
+                <p>¿Cómo desea que nuestro asesor se comunique con usted? <span class="asterisco">*</span></p>
+
+                <div class="campo-especifico"> 
+                    <div class="forma-contacto">
+                        <label class="campo-especifico__label" for="contacto-telefono">Teléfono</label>
+                        <input type="radio" name="contacto" value="telefono" id="contacto-telefono" required>
+
+                        <label class="campo-especifico__label" for="contacto-email">Email</label>
+                        <input type="radio" name="contacto" value="email" id="contacto-email">
+                    </div>
+                </div>
+
+                <div id="metodotel"></div>
+
+            </fieldset>
+
+            <p class="significado">* Campos obligatorios</p>
+
+            <div class="boton">
+                <input type="submit" value="Enviar" class="boton--verde-inline boton-formulario">
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer seccion"> 
+        <div class="contenedor contenido-footer">
+            <nav class="navegacion"> 
+                <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                <a class="navegacion__enlace" href="anuncios.html">Anuncios</a>
+                <a class="navegacion__enlace" href="blog.html">Blog</a>
+                <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+            </nav> 
+        </div>
+
+        <div class="contenido-footer-legal">
+            <a class="navegacion__enlace legal" href="aviso.html">Aviso Legal</a>
+            <a class="navegacion__enlace legal" href="politica.html">Política de Privacidad</a>
+        </div>
+
+        <p class="copyright">Tapia Inmobiliaria &reg; | Todos los derechos reservados 2022 &copy;</p>
+    </footer>
+    
+    <script src="build/js/bundle.js"></script>
+</body>
+</html>
